@@ -1,0 +1,52 @@
+[1mdiff --cc apps/web-antd/src/views/work/components/ChatBox.vue[m
+[1mindex cb04c37,1f6050a..0000000[m
+[1m--- a/apps/web-antd/src/views/work/components/ChatBox.vue[m
+[1m+++ b/apps/web-antd/src/views/work/components/ChatBox.vue[m
+[36m@@@ -525,30 -393,21 +393,37 @@@[m
+              </div>[m
+            </div>[m
+  [m
+[32m++<<<<<<< HEAD[m
+[32m +          <div[m
+[32m +            class="input-wrapper"[m
+[32m +            v-if="chatWindowStore.getUidInfoState(props.chat.uid)=='在线'&&(chatWindowStore.getContactMode(props.chat.uid,props.chat.contactId)!='拉黑')"[m
+[32m +          >[m
+[32m +            // <InputBox[m
+[32m +            //   :chatId="props.chat.packedid"[m
+[32m +            //   :chat="props.chat"[m
+[32m +            //   placeholder="发送消息..."[m
+[32m +            //   :minRows="2"[m
+[32m +            //   :maxRows="6"[m
+[32m +            //   :autofocus="true"[m
+[32m +            // />[m
+[32m +<!--            {{!props.chat.isChat&&chatWindowStore.getContactMode(props.chat.uid,props.chat.contactId)!='拉黑'}}-->[m
+[32m++=======[m
+[32m+           <div class="input-wrapper"[m
+[32m+             v-if="chatWindowStore.getUidInfoState(props.chat.uid) == '在线' && (chatWindowStore.getContactMode(props.chat.uid, props.chat.contactId) != '拉黑')">[m
+[32m+             <!-- <InputBox[m
+[32m+               :chatId="props.chat.packedid"[m
+[32m+               :chat="props.chat"[m
+[32m+               placeholder="发送消息..."[m
+[32m+               :minRows="2"[m
+[32m+               :maxRows="6"[m
+[32m+               :autofocus="true"[m
+[32m+             /> -->[m
+[32m+             <!--            {{!props.chat.isChat&&chatWindowStore.getContactMode(props.chat.uid,props.chat.contactId)!='拉黑'}}-->[m
+[32m++>>>>>>> 512f2514b98569887dc2fb68ad06d32bade3e08a[m
+              <div class="flex-1 min-h-36px">[m
+[31m-               <TextArea[m
+[31m-                 style="border:none"[m
+[31m-                 v-model:value="messageInput"[m
+[31m-                 placeholder="发送消息..."[m
+[31m-                 :auto-size="{ minRows: 2, maxRows: 6 }"[m
+[31m-                 @pressEnter.prevent="handleEnterPress"[m
+[31m-                 @input="handleInput"[m
+[31m-                 ref="inputElement"[m
+[31m-                 :disabled="chatStore.UidMap.get(props.chat.uid)?.online != 100"[m
+[31m-               />[m
+[32m+               <TextArea style="border:none" v-model:value="messageInput" placeholder="发送消息..."[m
+[32m+                 :auto-size="{ minRows: 2, maxRows: 6 }" @pressEnter.prevent="handleEnterPress" @input="handleInput"[m
+[32m+                 ref="inputElement" :disabled="chatStore.UidMap.get(props.chat.uid)?.online != 100" />[m
+              </div>[m
+  [m
+              <div class="input-actions">[m

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "extends": "@vben/tsconfig/web-app.json",
+  "compilerOptions": {
+    // 关闭严格模式
+    "strict": false,
+    // 忽略隐式 any
+    "noImplicitAny": false,
+    // 忽略严格空值检查
+    "strictNullChecks": false,
+    // 忽略函数参数类型检查
+    "noImplicitThis": false,
+    // 忽略未使用变量
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "baseUrl": ".",
+    "paths": {
+      "#/*": ["./src/*"]
+    }
+  },
+  "references": [{ "path": "./tsconfig.node.json" }],
+  "include": ["src/**/*.ts", "src/**/*.tsx", "src/**/*.vue"]
+}

@@ -1,0 +1,20 @@
+/* 全局字体覆盖 */
+* {
+  font-family: 'PingFang SC', 'PingFangSC', -apple-system, sans-serif !important;
+}
+
+html, body, div, span, h1, h2, h3, h4, h5, h6, p, 
+pre, a, code, em, img, small, strike, strong, sub, sup, 
+b, u, i, ol, ul, li, fieldset, form, label, table, caption, 
+tbody, tfoot, thead, tr, th, td, article, aside, canvas, 
+details, embed, figure, figcaption, footer, header, menu, 
+nav, output, section, summary, button, input, textarea, select {
+  font-family: 'PingFang SC', 'PingFangSC', -apple-system, sans-serif !important;
+}
+
+.ant-btn, .ant-input, .ant-select, .ant-dropdown-menu, 
+.ant-menu, .ant-modal, .ant-message, .ant-notification, 
+.ant-tooltip, .ant-popover, .ant-tabs, .ant-tag, 
+.ant-badge, .ant-card, .ant-drawer {
+  font-family: 'PingFang SC', 'PingFangSC', -apple-system, sans-serif !important;
+}

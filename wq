@@ -1,0 +1,225 @@
+[33mfe81274[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mdevelop[m[33m)[m feat: 新增表单验证更新
+[33m5b56dbb[m[33m ([m[1;31morigin/develop[m[33m, [m[1;31morigin/HEAD[m[33m)[m feat: 细节问题处理
+[33m95eba18[m icon及群头像调整
+[33m7bd612b[m 111
+[33m8f1a6b4[m 提测Merge branch 'develop' of https://github.com/Heliontech/ws-ui into develop
+[33mcc9ead9[m 媒体消息的描述增加翻译
+[33maf3afab[m feat: 图片闪烁问题二次修复验证
+[33mc699eab[m Merge branch 'develop' of github.com:Heliontech/ws-ui into develop
+[33m15c7415[m fix: 修复筛选器宽度
+[33me552341[m Merge branch 'develop' of https://github.com/Heliontech/ws-ui into develop
+[33mf134217[m fix: 强制light模式
+[33m3e899d8[m fix: 修复筛选器清空按钮
+[33m0d7e51f[m fix: 修复左侧列表样式问题
+[33m8592b24[m Merge branch 'develop' of github.com:Heliontech/ws-ui into develop
+[33m7bd3de1[m fix: 修复左侧列表样式问题
+[33m12fade5[m feat: 汇总更新内容，发布一个版本 2025.3.13 20:57
+[33m75a6bcb[m Merge branch 'develop' of https://github.com/Heliontech/ws-ui into develop
+[33m88e1630[m 继承聊天icon
+[33me4d6a85[m 22Merge branch 'develop' of https://github.com/Heliontech/ws-ui into develop
+[33md1843f7[m 联系人分组新增后同步最新数据到筛选中
+[33m2d0cdc0[m fix: 修复左侧会话刷新聊天刷新bug
+[33m266db3e[m Merge branch 'develop' of https://github.com/Heliontech/ws-ui into develop
+[33mfa3101f[m fix: 修复复制失效
+[33m420e9db[m 11Merge branch 'develop' of https://github.com/Heliontech/ws-ui into develop
+[33m4388a03[m 登录图片存静态
+[33mf5fddbf[m Merge branch 'develop' of github.com:Heliontech/ws-ui into develop
+[33m3039133[m fix: 修复左侧框晃动问题
+[33m1f4826c[m feat: 群成员列表更新
+[33m43f815a[m Merge branch 'develop' of github.com:Heliontech/ws-ui into develop
+[33m6935f1f[m fix: 修复左侧聊天顶部tab样式
+[33m6047cb1[m 111Merge branch 'develop' of https://github.com/Heliontech/ws-ui into develop
+[33m7d25932[m 账号状态
+[33mb3117f3[m Merge branch 'develop' of github.com:Heliontech/ws-ui into develop
+[33mbdad322[m feat: 添加全部筛选清空按钮
+[33m990bce6[m feat: 文案修改
+[33m57892be[m feat: 排序功能移除
+[33m45e11e1[m feat: 备注框固定高度，给了一定的高度限制
+[33m1ffda45[m feat: 搜索问题更新
+[33ma3e8996[m feat: 图片闪烁问题处理
+[33mdb43357[m fix: 强制亮色主题
+[33m744b8bc[m Merge branch 'develop' of https://github.com/Heliontech/ws-ui into develop
+[33m1b4e5dc[m fix: 操作失败提示
+[33m95be6f6[m 更新内容
+[33mc363ddf[m 版本更新Merge branch 'develop' of https://github.com/Heliontech/ws-ui into develop
+[33m1580ed1[m Merge branch 'develop' of https://github.com/Heliontech/ws-ui into develop
+[33m34a022b[m 本版本更新提示更新内容
+[33m44b1e50[m fix: 输入框长度限制
+[33m506da4b[m 图片预览上的眼睛和图标
+[33mf65fc9f[m 异常会话展开折叠
+[33mb149799[m 批量删除
+[33ma9b3828[m 屏蔽ai角色编辑
+[33mdd679ae[m 修复添加ai角色未编辑时保存报错
+[33ma9ce43d[m 屏蔽展开收起
+[33m4c48482[m 屏蔽展开收缩Merge branch 'develop' of https://github.com/Heliontech/ws-ui into develop
+[33ma567c1d[m showCollapseButton屏蔽,
+[33md2fcd21[m fix:修复刷新消息 再次发送无法发送的问题
+[33m698f92d[m fix: title修改为WhatsApp
+[33md631be7[m Merge branch 'develop' of https://github.com/Heliontech/ws-ui into develop
+[33mba0204c[m fix: 修复icon图标、表单提示
+[33mf592e35[m 浏览器强制使用亮色系
+[33m3e30237[m 账号状态提示矫正
+[33mc5ea2b3[m a配置补充状态必填和初始化
+[33m23186e0[m icon悬浮不显示背景色
+[33mdd9108f[m 异常会话不显示详情
+[33m401f905[m 登录提示全中文
+[33md62001b[m 联系人分组-新增分组及时同步筛选项中
+[33mcb37e30[m 12Merge branch 'develop' of https://github.com/Heliontech/ws-ui into develop
+[33ma598f95[m ai时间范围调整为60
+[33m92e8477[m fix: 修复tabs列表刷新
+[33mcdd0527[m feat: 打包问题修复
+[33m7b697ba[m 群昵称Merge branch 'develop' of https://github.com/Heliontech/ws-ui into develop
+[33mec7422c[m 群聊显示消息昵称
+[33mde9ecca[m fix: 修复tabs列表刷新、actions操作逻辑判断
+[33m10594b9[m 增加群成员昵称
+[33m9f6ee78[m logic页文案修改
+[33m2f17cf0[m feat: 聊天记录列表增加查询限制
+[33mb7e8a04[m fix:修复拉黑以及
+[33m1a010e4[m fix:修复拉黑
+[33mb93a004[m fix:修复拉黑
+[33m0f4ba45[m 折叠右侧Merge branch 'develop' of https://github.com/Heliontech/ws-ui into develop
+[33m2df75f8[m 右侧信息折叠
+[33md309f6b[m feat: 默认头像预览更新
+[33m1ec27f0[m 增加继承聊天tips
+[33m26c6b2e[m 99
+[33m9a14fd2[m 列表文字切换对齐
+[33md8ec4a2[m feat: 细节问题处理
+[33m569e3b4[m 00
+[33m857fa45[m 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111Merge branch 'develop' of https://github.com/Heliontech/ws-ui into develop
+[33m3833fe6[m 版权屏蔽
+[33m00bfcbb[m feat: 间距以及全部筛选的popover显示优化
+[33md103547[m fix: 修复图片预览
+[33mde53754[m fix:冲突
+[33maa7f3ea[m Merge branch 'develop' of https://github.com/Heliontech/ws-ui into develop
+[33mb55169c[m Merge branch 'develop' of github.com:Heliontech/ws-ui into develop
+[33m95ab29f[m feat: 调整全部筛选组件
+[33mc1c1495[m Merge branch 'develop' of https://github.com/Heliontech/ws-ui into develop
+[33mb8df245[m merge代码
+[33m45b45fd[m fix:冲突
+[33ma02afea[m feat: 增加坐席显示
+[33maac6f0d[m fix:冲突
+[33ma8648bd[m feat: 添加登录页面标题简介文案
+[33meb1de35[m Merge branch 'develop' of github.com:Heliontech/ws-ui into develop
+[33mf43e242[m fix: 解决全部筛选冲突
+[33m3240758[m fix:下拉菜单的选项图标文字居中调整
+[33m3643ab3[m fix:冲突
+[33maa5643b[m fix:冲突
+[33m5d0fc6e[m fix:冲突
+[33m4ad1546[m Merge branch 'develop' of github.com:Heliontech/ws-ui into develop
+[33ma76788a[m fix:冲突
+[33mb258a4b[m feat: 添加登录界面
+[33m9d425c2[m feat: 群成员的样式细节对齐ui
+[33m928afeb[m fix:冲突
+[33med397d7[m feat: 快捷回复顺序回滚
+[33m6ad4e9e[m feat:  群成员搜索回滚提交
+[33m121a4ff[m fix:冲突
+[33m592dd9f[m fix:冲突
+[33mdf2c75d[m feat: 群成员搜索新增，客户基本信息样式稍微调整
+[33m9f2cb04[m fix:冲突
+[33mf0d32e1[m fix:冲突
+[33mc60b4aa[m fix:冲突
+[33m8769fe1[m fix:冲突
+[33m33fcb1b[m fix:冲突
+[33m1a459fc[m feat: 修复冲突异常
+[33m134a65c[m fix:更新头像状态
+[33m33a07af[m fix: 样式微调
+[33m258ee52[m feat: 群聊ui更新
+[33m5f969e6[m fix: 样式微调
+[33mef49529[m fix:更新菜单栏隐藏
+[33m6bf53a0[m Merge branch 'develop' of github.com:Heliontech/ws-ui into develop
+[33m587fef4[m Merge branch 'develop' of https://github.com/Heliontech/ws-ui into develop
+[33m492bc77[m feat: 修复全部筛选框弹窗默认为false
+[33mdaf82da[m Merge branch 'develop' of github.com:Heliontech/ws-ui into develop
+[33m747a1c8[m feat: 修复全部筛选框弹窗
+[33mea3bc5b[m chore: 样式微调
+[33mcc673ab[m Merge branch 'develop' of github.com:Heliontech/ws-ui into develop
+[33m822e9e5[m fix:更新统计
+[33mc1cfd7b[m Merge branch 'develop' of https://github.com/Heliontech/ws-ui into develop
+[33m43bf1f1[m ui样式 Merge branch 'develop' of https://github.com/Heliontech/ws-ui into develop
+[33m3e7339d[m fix:调整客服
+[33m9b38ced[m fix:调整客服
+[33meccc335[m fix:调整客服
+[33m9948b54[m 消息样式
+[33m6808622[m chore: 样式微调
+[33mda7a426[m feat: 用户状态统计
+[33m873835e[m Merge branch 'develop' of https://github.com/Heliontech/ws-ui into develop
+[33mb7af01c[m feat: 工作台TbasUI改版
+[33m2c9c654[m fix:翻译样式调整
+[33m42ab773[m fix:增加间距
+[33m6818c0b[m 翻译回调
+[33m68e8180[m 音频样式，增加导航栏
+[33med5c4bb[m Merge branch 'develop' of github.com:Heliontech/ws-ui into develop
+[33m263eddc[m fix:备份
+[33me958640[m 已读状态调整
+[33md6191bd[m 发送图标
+[33m4081fac[m 输入框翻译配置修复
+[33m2274865[m 头像
+[33m2426b87[m 头像ui调整
+[33m50ba1b0[m 聊天记录样式优化
+[33m0e4146b[m 聊天消息UI优化
+[33m2371030[m 优化输入框ui及聊天头部
+[33mc52557d[m fix:恢复样式
+[33m695941a[m Merge branch 'develop' of github.com:Heliontech/ws-ui into develop
+[33m17fdcc0[m fix:增加过滤框
+[33m23e14b1[m 会话面板
+[33m70e4335[m 背景色替换
+[33m95ffe42[m ui优化
+[33m86a5bef[m 合并代码Merge branch 'develop' of https://github.com/Heliontech/ws-ui into develop
+[33m11985ea[m 菜单功能完善
+[33m512f251[m fix:回复会话列表
+[33m89a2b30[m Merge branch 'develop' of github.com:Heliontech/ws-ui into develop
+[33m6be4985[m[33m ([m[1;31morigin/develop_1.0.0[m[33m)[m fix:增加图标
+[33m0c48b77[m feat: 菜单折叠按钮隐藏
+[33med29c00[m feat: 新增快捷回复
+[33m1444b3e[m 重构聊天输入框组件
+[33m35db45f[m fix:修复视频播放发送不能展示
+[33m1448e33[m fix:更新联系人组件
+[33m83ab4e4[m fix:更新音视频通话的 头像显示
+[33m2f08b05[m fix:修复屏蔽拉黑发送消息聊天
+[33m186bba3[m fix:增加好友头像组件
+[33me0526ba[m fix:调整ng上传大小以及限制ai延迟时间规则
+[33m6fe3f0b[m fix:修复视频全屏
+[33m4fbd3b4[m Merge branch 'develop' of github.com:Heliontech/ws-ui into develop
+[33m10caa3d[m fix:还原顶号的回滚
+[33m7f239d8[m feat: 监控问题和情景库的修复
+[33m5b2c0a8[m Merge branch 'develop' of github.com:Heliontech/ws-ui into develop
+[33m771bf11[m feat: 监控滑块问题更新
+[33mdc99116[m Merge branch 'develop' of github.com:Heliontech/ws-ui into develop
+[33m0bb9477[m fix;修复状态异常
+[33m1a3f8c3[m feat: 监控需求变更处理
+[33m727d374[m Merge branch 'develop' of github.com:Heliontech/ws-ui into develop
+[33mb4cebca[m fix:快捷回复以及聊天的备注联系人的字段显示
+[33m31e662b[m feat: 账号修改信息改成trigger:click的形式
+[33m9873715[m Merge branch 'develop' of github.com:Heliontech/ws-ui into develop
+[33me1a9dc3[m fix:修复群聊消息乱插入以及继承聊天过滤老会话的
+[33mbc112a0[m feat: 标签样式不统一bug修复
+[33mbc16d1e[m Merge branch 'develop' of github.com:Heliontech/ws-ui into develop
+[33m41406bf[m feat: 聊天窗口输入太多内容不会还原bug修复2
+[33m61fe4cc[m Merge branch 'develop' of github.com:Heliontech/ws-ui into develop
+[33m6f7bc63[m fix:修复群聊异常显示继承聊天的问题
+[33m50732a7[m feat: 聊天窗口输入太多内容不会还原bug修复
+[33mdbde52a[m feat: 监控问题修复完成
+[33m78891a3[m fix:修复ng的配置
+[33m85d2375[m fix:音视频时间不一致
+[33m1bc4d63[m fix:音视频弹框的样式更改
+[33m065de53[m fix:修复最后一条推送消息删除失败的问题
+[33m88f624d[m feat : 通知面板获取头像更新
+[33mfd516f7[m feat:  接受语音通话的时候弹窗效果更新
+[33ma4ba614[m fix:增加添加好友随机打招呼
+[33ma6f023b[m Merge branch 'develop' of github.com:Heliontech/ws-ui into develop
+[33m6d3c8f0[m fix:坐席屏蔽数据中心
+[33mf73e311[m feat: 数据中心下面的统计改成默认15天，并且加上友好提示
+[33m670eceb[m 屏蔽账号列表的展开收起
+[33m98b03f3[m Merge branch 'develop' of https://github.com/Heliontech/ws-ui into develop
+[33mf8dfe60[m 小窗口聊天组件及交互（暂时屏蔽）
+[33m1bc80f3[m Merge branch 'develop' of github.com:Heliontech/ws-ui into develop
+[33m164e44a[m fix:修复随机联系人
+[33m211d41f[m feat: 监控滚动条处理更新
+[33mfd1b3d0[m fix：修复账号批量的问题
+[33m7db1a37[m fix:修复批量设置时间英文提示
+[33m60630da[m fix:修复状态
+[33m9eccfb3[m fix:修复花括号
+[33m4e311cf[m delete unused
+[33mf396e91[m init
+[33macc1087[m init
+[33m456650f[m[33m ([m[1;31morigin/master[m[33m)[m Initial commit

@@ -1,0 +1,43 @@
+1：/api/externalSysUser/page 分页查询坐席账号
+缺少账号状态以及手机号过滤过滤查询
+缺少修改昵称，头像，手机号
+
+需要确认是否需要各种时间字段排序
+
+
+
+
+2：/externalCustomerSystem/usersPage  获取账号接口
+坐席只返回了坐席id 加一个坐席账号  或者提供一个查询全部的接口前端缓存关系 也有坐席下拉下拉框需要用这个
+需要确认需要增加排序查询字段
+allBinds: false不生效 true生效
+
+
+const [BindDrawer, bindDrawerApi] = useVbenDrawer({
+  connectedComponent: bindDrawer,
+});
+function handleBind() {
+  const rows = tableApi.grid.getCheckboxRecords();
+  const uids = rows.map((row: SysUser) => row.uid);
+
+  console.log("handleBind.uids", uids)
+
+  bindDrawerApi.setData({uids});
+  bindDrawerApi.open();
+}
+
+
+
+
+3:/api/externalCustomerSystem/batchAssignment
+accounid=0 取消分配不了
+
+
+4:缺少查询租户或者坐席下面的分页查询聊天记录的接口
+
+
+
+5：externalAiRole
+externalAiRole 缺少单个修改接口
+导入的参数keyWord多一个冒号
+缺少批量删除

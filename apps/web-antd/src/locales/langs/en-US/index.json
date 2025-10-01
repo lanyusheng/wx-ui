@@ -1,0 +1,33 @@
+{
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "codeLogin": "Code Login",
+    "qrcodeLogin": "Qr Code Login",
+    "forgetPassword": "Forget Password"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "analytics": "Analytics",
+    "workspace": "Workspace"
+  },
+  "新增": "Add",
+  "编辑": "Edit",
+  "删除": "Delete",
+  "批量删除": "Batch Delete",
+  "批量导出": "Batch Export",
+  "导出": "Export",
+  "搜索": "Search",
+  "重置": "Reset",
+  "租户编号": "Tenant ID",
+  "租户名称": "Tenant Name",
+  "联系人": "Contact Person",
+  "联系电话": "Contact Phone",
+  "重置": "Reset",
+  "搜索": "Search",
+  "租户列表": "Tenant List",
+  "到期时间": "Expiration Time",
+  "租户状态": "Tenant Status",
+  "操作": "Actions",
+  "请输入": "Please enter"
+}
